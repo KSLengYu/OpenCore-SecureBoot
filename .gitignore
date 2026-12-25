@@ -1,0 +1,12 @@
+build/
+.secboot_local/
+.sb_local/
+*.key
+*.priv
+*.pem
+*.auth
+*.esl
+__pycache__/
+*.pyc
+._*
+.DS_Store
