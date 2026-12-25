@@ -1,3 +1,6 @@
+/* Copyright (c) 2026 KSLengYu
+ * SPDX-License-Identifier: BSD-2-Clause */
+
 #ifndef OCSEC_CONSOLE_H
 #define OCSEC_CONSOLE_H
 

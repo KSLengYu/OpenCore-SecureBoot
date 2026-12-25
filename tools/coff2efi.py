@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 KSLengYu
+# SPDX-License-Identifier: BSD-2-Clause
 """Minimal multi-object x86_64 COFF to PE32+ UEFI (.efi) linker and verifier.
 
 Zero external dependencies. Designed for Apple Clang targeting

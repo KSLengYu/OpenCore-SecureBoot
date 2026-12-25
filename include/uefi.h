@@ -1,3 +1,6 @@
+/* Copyright (c) 2026 KSLengYu
+ * SPDX-License-Identifier: BSD-2-Clause */
+
 #ifndef OCSEC_UEFI_H
 #define OCSEC_UEFI_H
 

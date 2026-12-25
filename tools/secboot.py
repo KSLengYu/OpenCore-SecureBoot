@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 KSLengYu
+# SPDX-License-Identifier: BSD-2-Clause
 """Zero-dependency UEFI Secure Boot tooling for OpenCore (Python 3 + system openssl).
 
 Works with macOS LibreSSL 3.3.6 and OpenSSL 3.x. Never commit generated private keys.

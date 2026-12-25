@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 KSLengYu
+# SPDX-License-Identifier: BSD-2-Clause
 """Automated test suite for tools/coff2efi.py using Apple Clang."""
 
 from __future__ import annotations

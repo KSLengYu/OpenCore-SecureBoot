@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 KSLengYu
+# SPDX-License-Identifier: BSD-2-Clause
 """Unit tests for tools/secboot.py using real PE32+ binaries and system openssl."""
 
 from __future__ import annotations
